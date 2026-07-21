@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+```
+<meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+>
+
+<meta
+    name="description"
+    content="Privacy Policy for Paisa in&out by Devistic Vertex."
+>
+
+<meta
+    name="robots"
+    content="index, follow"
+>
+
+<title>Privacy Policy - Paisa in&out</title>
+
+<style>
+    :root {
+        --text: #1f2937;
+        --heading: #111827;
+        --muted: #6b7280;
+        --border: #e5e7eb;
+        --surface: #f9fafb;
+        --accent: #111827;
+    }
+
+    * {
+        box-sizing: border-box;
+    }
+
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        margin: 0;
+        padding: 0;
+        background: #ffffff;
+        color: var(--text);
+        font-family:
+            -apple-system,
+            BlinkMacSystemFont,
+            "Segoe UI",
+            Roboto,
+            Helvetica,
+            Arial,
+            sans-serif;
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+    .container {
+        width: 100%;
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 56px 24px 72px;
+    }
+
+    header {
+        margin-bottom: 36px;
+        padding-bottom: 32px;
+        border-bottom: 1px solid var(--border);
+    }
+
+    h1 {
+        margin: 0 0 12px;
+        color: var(--heading);
+        font-size: 36px;
+        line-height: 1.25;
+        font-weight: 700;
+    }
+
+    h2 {
+        margin-top: 42px;
+        margin-bottom: 14px;
+        color: var(--heading);
+        font-size: 24px;
+        line-height: 1.35;
+        font-weight: 650;
+    }
+
+    h3 {
+        margin-top: 28px;
+        margin-bottom: 10px;
+        color: var(--heading);
+        font-size: 18px;
+        line-height: 1.4;
+        font-weight: 650;
+    }
+
+    p {
+        margin: 12px 0;
+    }
+
+    ul {
+        margin: 14px 0;
+        padding-left: 26px;
+    }
+
+    li {
+        margin: 8px 0;
+    }
+
+    strong {
+        color: var(--heading);
+    }
+
+    a {
+        color: var(--accent);
+        font-weight: 600;
+        text-decoration: underline;
+        text-underline-offset: 2px;
+    }
+
+    a:hover {
+        opacity: 0.75;
+    }
+
+    .app-name {
+        margin: 0 0 8px;
+        color: var(--heading);
+        font-size: 20px;
+        font-weight: 600;
+    }
+
+    .meta {
+        margin: 0;
+        color: var(--muted);
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    .notice {
+        margin: 26px 0;
+        padding: 20px 22px;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+    }
+
+    .toc {
+        margin: 28px 0;
+        padding: 22px;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+    }
+
+    .toc h2 {
+        margin-top: 0;
+        font-size: 20px;
+    }
+
+    .toc ul {
+        margin-bottom: 0;
+    }
+
+    footer {
+        margin-top: 56px;
+        padding-top: 24px;
+        border-top: 1px solid var(--border);
+        color: var(--muted);
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    @media (max-width: 600px) {
+        .container {
+            padding: 36px 18px 52px;
+        }
+
+        h1 {
+            font-size: 30px;
+        }
+
+        h2 {
+            font-size: 21px;
+        }
+
+        body {
+            font-size: 15px;
+        }
+    }
+</style>
+```
+
+</head>
+
+<body>
+
+<main class="container">
+
+```
+<header>
+    <h1>Privacy Policy</h1>
+
+    <p class="app-name">
+        Paisa in&out
+    </p>
+
+    <p class="meta">
+        <strong>Developer:</strong> Devistic Vertex<br>
+        <strong>Effective Date:</strong> 12 August 2026
+    </p>
+</header>
+
+
+<p>
+    Devistic Vertex ("Devistic Vertex", "we", "us", or "our")
+    respects your privacy and is committed to protecting the information
+    you use while using <strong>Paisa in&out</strong> ("Paisa in&out",
+    "the App", or "our App").
+</p>
+
+<p>
+    This Privacy Policy explains what information may be provided to or
+    accessed by the App, how that information is used, how it is stored,
+    what permissions the App may request, and the choices available to
+    you.
+</p>
+
+<div class="notice">
+    <strong>Privacy at a glance:</strong>
+    Paisa in&out does not require you to create an account or register
+    for an account. Based on the App's current design and configuration,
+    information that you enter or create within the App is intended to
+    remain stored locally on your device. Devistic Vertex does not operate
+    a cloud database for storing your personal App records and does not
+    intentionally transmit your locally stored App records to its own
+    servers.
+</div>
+
+
+<div class="toc">
+
+    <h2>Contents</h2>
+
+    <ul>
+        <li><a href="#information">1. Information You Provide</a></li>
+        <li><a href="#profile-images">2. Profile Images</a></li>
+        <li><a href="#contacts">3. Contacts Permission</a></li>
+        <li><a href="#notifications">4. Notifications Permission</a></li>
+        <li><a href="#local-storage">5. Local Storage and Data Processing</a></li>
+        <li><a href="#deletion">6. Data Deletion</a></li>
+        <li><a href="#admob">7. Advertising and Google AdMob</a></li>
+        <li><a href="#not-collected">8. Information We Do Not Intentionally Collect</a></li>
+        <li><a href="#security">9. Data Security</a></li>
+        <li><a href="#children">10. Children's Privacy</a></li>
+        <li><a href="#third-party">11. Third-Party Services</a></li>
+        <li><a href="#choices">12. Your Privacy Choices</a></li>
+        <li><a href="#changes">13. Changes to This Privacy Policy</a></li>
+        <li><a href="#contact">14. Contact Us</a></li>
+    </ul>
+
+</div>
+
+
+<section id="information">
+
+    <h2>1. Information You Provide</h2>
+
+    <p>
+        Depending on the features you use, Paisa in&out may allow you to
+        voluntarily provide or create information within the App.
+        This may include:
+    </p>
+
+    <ul>
+        <li>Your name.</li>
+
+        <li>
+            Your mobile phone number.
+        </li>
+
+        <li>
+            An optional profile image.
+        </li>
+
+        <li>
+            Financial and transaction information that you choose to enter
+            into the App, including, where applicable, income records,
+            expense records, lending records, borrowing records, amounts
+            owed, amounts receivable, wallet information, transaction
+            details, notes, and other related financial records.
+        </li>
+    </ul>
+
+    <p>
+        Information that you voluntarily enter into the App is used to
+        provide and operate the App's features and functionality.
+    </p>
+
+    <p>
+        Based on the App's current architecture, this information is
+        intended to be stored locally on your device rather than being
+        uploaded to or stored in a cloud database operated by Devistic
+        Vertex.
+    </p>
+
+</section>
+
+
+<section id="profile-images">
+
+    <h2>2. Profile Images</h2>
+
+    <p>
+        Paisa in&out may provide an optional feature that allows you to
+        select a profile image from your device.
+    </p>
+
+    <p>
+        If you choose to add a profile image, the image is used to provide
+        the profile functionality within the App and is stored locally on
+        your device.
+    </p>
+
+    <p>
+        The profile image is not intentionally uploaded by Paisa in&out
+        to servers operated by Devistic Vertex and is not intentionally
+        stored by Devistic Vertex in a cloud database.
+    </p>
+
+    <p>
+        You may remove or replace your profile image using the functionality
+        available within the App.
+    </p>
+
+</section>
+
+
+<section id="contacts">
+
+    <h2>3. Contacts Permission</h2>
+
+    <p>
+        Paisa in&out may request access to your device's contacts.
+        This permission is optional and is requested to support features
+        that allow you to select or import contact information when using
+        relevant functionality within the App.
+    </p>
+
+    <p>
+        When you grant Contacts permission, the App may temporarily access
+        relevant contact information, such as a contact's name or mobile
+        phone number, for the purpose of selecting or importing a person
+        within the applicable App feature.
+    </p>
+
+    <p>
+        Contact information accessed through the Contacts permission is
+        not intended to be permanently stored by the App as a separate
+        imported contacts database. Contact information may be processed
+        temporarily while you use the relevant feature.
+    </p>
+
+    <p>
+        The App does not intentionally upload your device contacts to
+        servers operated by Devistic Vertex.
+    </p>
+
+    <p>
+        You can control or revoke Contacts permission at any time through
+        your device's operating system settings. If you deny or revoke
+        Contacts permission, features that depend on contact access may
+        not function as intended.
+    </p>
+
+</section>
+
+
+<section id="notifications">
+
+    <h2>4. Notifications Permission</h2>
+
+    <p>
+        Paisa in&out may request permission to send notifications to your
+        device.
+    </p>
+
+    <p>
+        Notifications may be used to provide reminders and transaction-
+        related notifications associated with the information and
+        activities you manage within the App.
+    </p>
+
+    <p>
+        Notifications may help you remember relevant financial records,
+        reminders, or transaction-related activities that you configure
+        or manage within Paisa in&out.
+    </p>
+
+    <p>
+        You may allow, deny, or later revoke notification permission
+        through your device's operating system settings.
+    </p>
+
+    <p>
+        If notification permission is disabled, the App may not be able
+        to deliver reminders or transaction notifications.
+    </p>
+
+</section>
+
+
+<section id="local-storage">
+
+    <h2>5. Local Storage and Data Processing</h2>
+
+    <p>
+        Paisa in&out does not require account registration, login, or
+        account creation to use its core functionality.
+    </p>
+
+    <p>
+        The App is designed to store the information you create or enter
+        within the App locally on your device.
+    </p>
+
+    <p>
+        Devistic Vertex does not maintain a cloud account or server-side
+        database for storing your personal App records.
+    </p>
+
+    <p>
+        Because your App data is stored locally, Devistic Vertex does not
+        have routine access to your locally stored records.
+    </p>
+
+    <p>
+        The security and availability of locally stored information may
+        depend on the security, configuration, and integrity of your device
+        and operating system.
+    </p>
+
+    <p>
+        You are responsible for maintaining appropriate security for your
+        device. We recommend using available device security features,
+        such as a passcode, PIN, password, fingerprint authentication,
+        or biometric authentication.
+    </p>
+
+</section>
+
+
+<section id="deletion">
+
+    <h2>6. Data Deletion</h2>
+
+    <p>
+        Paisa in&out provides functionality that allows you to delete
+        your stored App data directly within the App.
+    </p>
+
+    <p>
+        You may delete your locally stored information at any time using
+        the available deletion functionality provided within Paisa in&out.
+    </p>
+
+    <p>
+        Because the App's primary data storage is local to your device,
+        deletion performed within the App is intended to remove the
+        corresponding locally stored information.
+    </p>
+
+    <p>
+        You may also uninstall Paisa in&out from your device. However,
+        device-level deletion and backup behavior may vary depending on
+        your operating system, device manufacturer, and device backup
+        configuration.
+    </p>
+
+    <p>
+        If you have questions about deleting information or need assistance
+        with the App's data deletion functionality, you may contact us at
+        <a href="mailto:devisticvertex@gmail.com">
+            devisticvertex@gmail.com
+        </a>.
+    </p>
+
+</section>
+
+
+<section id="admob">
+
+    <h2>7. Advertising and Google AdMob</h2>
+
+    <p>
+        Paisa in&out includes integration with the Google AdMob software
+        development kit (SDK).
+    </p>
+
+    <p>
+        Based on the current configuration provided by Devistic Vertex,
+        AdMob data collection is disabled and the App does not currently
+        display advertisements or personalized advertisements.
+    </p>
+
+    <p>
+        Because the App's advertising configuration may change in the
+        future, we may update this Privacy Policy if the App begins
+        displaying advertisements or if the applicable data practices
+        change.
+    </p>
+
+    <p>
+        If Google services are used or become active within the App,
+        Google may process information according to its applicable terms
+        and privacy policies.
+    </p>
+
+    <p>
+        For additional information about Google's privacy practices,
+        please review Google's official privacy documentation.
+    </p>
+
+</section>
+
+
+<section id="not-collected">
+
+    <h2>8. Information We Do Not Intentionally Collect</h2>
+
+    <p>
+        Based on the current design and configuration of Paisa in&out,
+        Devistic Vertex does not intentionally collect or store your
+        personal App records on its own servers.
+    </p>
+
+    <p>
+        The App does not require account registration or login.
+    </p>
+
+    <p>
+        We do not intentionally collect or store your profile images,
+        imported contact information, or financial records on servers
+        operated by Devistic Vertex.
+    </p>
+
+    <p>
+        The App is not designed to intentionally collect precise location
+        information.
+    </p>
+
+    <p>
+        The App does not intentionally maintain a permanent copy of your
+        device's contacts as a separate contact database.
+    </p>
+
+</section>
+
+
+<section id="security">
+
+    <h2>9. Data Security</h2>
+
+    <p>
+        We take reasonable measures in designing and operating Paisa
+        in&out to keep user-provided App information stored locally on
+        the user's device rather than transmitting it to our own servers.
+    </p>
+
+    <p>
+        However, no method of electronic storage, local device storage,
+        or transmission over the internet can be guaranteed to be
+        completely secure.
+    </p>
+
+    <p>
+        Since your App information is stored locally, you should take
+        reasonable steps to protect your device against unauthorized
+        access, loss, theft, or misuse.
+    </p>
+
+    <p>
+        Devistic Vertex is not responsible for unauthorized access to
+        information resulting from the loss, theft, compromise, or
+        unauthorized use of your device.
+    </p>
+
+</section>
+
+
+<section id="children">
+
+    <h2>10. Children's Privacy</h2>
+
+    <p>
+        Paisa in&out is intended for a general audience, including adults
+        and teenagers.
+    </p>
+
+    <p>
+        The App does not require users to create an account or submit
+        personal information directly to Devistic Vertex.
+    </p>
+
+    <p>
+        We do not knowingly collect personal information from children
+        through servers operated by Devistic Vertex.
+    </p>
+
+    <p>
+        If you are a parent or legal guardian and believe that a child has
+        provided personal information directly to Devistic Vertex, or if
+        you have concerns about a child's use of the App, please contact
+        us at:
+    </p>
+
+    <p>
+        <a href="mailto:devisticvertex@gmail.com">
+            devisticvertex@gmail.com
+        </a>
+    </p>
+
+    <p>
+        We will review such requests and take appropriate action where
+        required by applicable law.
+    </p>
+
+</section>
+
+
+<section id="third-party">
+
+    <h2>11. Third-Party Services</h2>
+
+    <p>
+        Paisa in&out may include third-party software components and
+        services that help provide specific functionality.
+    </p>
+
+    <p>
+        The current App configuration includes integration with the
+        Google AdMob SDK. Based on the current configuration, AdMob data
+        collection is disabled and advertisements are not currently
+        displayed.
+    </p>
+
+    <p>
+        Third-party service providers may maintain their own privacy
+        policies, terms of service, and data handling practices.
+    </p>
+
+    <p>
+        We encourage users to review the privacy policies and terms of
+        applicable third-party providers when relevant.
+    </p>
+
+    <p>
+        If the App's third-party services or data practices change
+        materially, this Privacy Policy may be updated accordingly.
+    </p>
+
+</section>
+
+
+<section id="choices">
+
+    <h2>12. Your Privacy Choices</h2>
+
+    <p>
+        You have control over the information you voluntarily provide and
+        the permissions you grant to Paisa in&out.
+    </p>
+
+    <p>
+        Depending on your device and operating system, you may:
+    </p>
+
+    <ul>
+        <li>
+            Choose whether to provide optional information.
+        </li>
+
+        <li>
+            Choose whether to add an optional profile image.
+        </li>
+
+        <li>
+            Allow or deny Contacts permission.
+        </li>
+
+        <li>
+            Allow or deny Notifications permission.
+        </li>
+
+        <li>
+            Revoke previously granted permissions through your device
+            settings.
+        </li>
+
+        <li>
+            Delete locally stored App data using the App's available
+            deletion functionality.
+        </li>
+
+        <li>
+            Uninstall the App from your device.
+        </li>
+    </ul>
+
+</section>
+
+
+<section id="changes">
+
+    <h2>13. Changes to This Privacy Policy</h2>
+
+    <p>
+        We may update this Privacy Policy from time to time to reflect
+        changes to Paisa in&out, changes to our practices, changes to
+        third-party services, or changes in applicable laws and
+        regulations.
+    </p>
+
+    <p>
+        When we make changes to this Privacy Policy, we will update the
+        Effective Date displayed at the beginning of this document.
+    </p>
+
+    <p>
+        We encourage you to periodically review this Privacy Policy to
+        remain informed about how Paisa in&out handles information.
+    </p>
+
+    <p>
+        Your continued use of the App after an updated Privacy Policy
+        becomes effective constitutes your acknowledgment of the updated
+        policy to the extent permitted by applicable law.
+    </p>
+
+</section>
+
+
+<section id="contact">
+
+    <h2>14. Contact Us</h2>
+
+    <p>
+        If you have questions, concerns, requests, or complaints regarding
+        this Privacy Policy or the privacy practices of Paisa in&out,
+        please contact Devistic Vertex.
+    </p>
+
+    <p>
+        <strong>Developer:</strong> Devistic Vertex
+    </p>
+
+    <p>
+        <strong>App:</strong> Paisa in&out
+    </p>
+
+    <p>
+        <strong>Privacy Email:</strong>
+        <a href="mailto:devisticvertex@gmail.com">
+            devisticvertex@gmail.com
+        </a>
+    </p>
+
+    <p>
+        We will review privacy-related inquiries and respond as
+        appropriate.
+    </p>
+
+</section>
+
+
+<footer>
+
+    <p>
+        &copy; 2026 Devistic Vertex. All rights reserved.
+    </p>
+
+    <p>
+        This Privacy Policy applies to Paisa in&out and is effective from
+        12 August 2026.
+    </p>
+
+</footer>
+```
+
+</main>
+
+</body>
+</html>
