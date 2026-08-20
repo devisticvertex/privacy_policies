@@ -1,158 +1,271 @@
-```html
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Privacy Policy - Zeno Fit</title>
+    <title>Privacy Policy - Zeno Fit Calorie Counter</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
-        body {
-            font-family: Arial, sans-serif;
-            line-height: 1.7;
+        :root {
+            --primary: #2563eb;
+            --primary-hover: #1d4ed8;
+            --bg: #0b0f17;
+            --card-bg: #131b2e;
+            --text-main: #f3f4f6;
+            --text-secondary: #9ca3af;
+            --border: #1e293b;
+            --accent-green: #10b981;
+            --accent-red: #ef4444;
+            --accent-blue: #38bdf8;
+        }
+
+        * {
+            box-sizing: border-box;
             margin: 0;
             padding: 0;
-            background: #f7f9fc;
-            color: #222;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            line-height: 1.7;
+            background-color: var(--bg);
+            color: var(--text-main);
+            padding: 40px 20px;
         }
 
         .container {
-            max-width: 900px;
-            margin: auto;
-            padding: 40px 20px;
-            background: #ffffff;
+            max-width: 860px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            border-radius: 24px;
+            border: 1px solid var(--border);
+            padding: 48px 40px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.5);
         }
 
-        h1,
-        h2 {
-            color: #111827;
+        .header {
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 24px;
+            margin-bottom: 36px;
+        }
+
+        .badge {
+            display: inline-block;
+            background: rgba(37, 99, 235, 0.15);
+            color: #60a5fa;
+            font-size: 0.85rem;
+            font-weight: 700;
+            padding: 6px 14px;
+            border-radius: 20px;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
         }
 
         h1 {
-            border-bottom: 2px solid #2563eb;
-            padding-bottom: 10px;
+            font-size: 2.4rem;
+            font-weight: 800;
+            color: #ffffff;
+            margin-bottom: 8px;
+            letter-spacing: -0.5px;
         }
 
-        p,
+        .effective-date {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+        }
+
+        h2 {
+            font-size: 1.35rem;
+            font-weight: 700;
+            color: var(--accent-blue);
+            margin-top: 36px;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        p {
+            font-size: 1rem;
+            color: #d1d5db;
+            margin-bottom: 16px;
+        }
+
+        ul {
+            margin-bottom: 20px;
+            padding-left: 24px;
+        }
+
         li {
-            font-size: 16px;
+            font-size: 1rem;
+            color: #d1d5db;
+            margin-bottom: 8px;
+        }
+
+        strong {
+            color: #ffffff;
+        }
+
+        .card-box {
+            background: rgba(15, 23, 42, 0.6);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 24px;
+            margin: 20px 0;
+        }
+
+        .highlight-box {
+            background: rgba(239, 68, 68, 0.1);
+            border: 1px solid rgba(239, 68, 68, 0.3);
+            border-radius: 16px;
+            padding: 24px;
+            margin: 24px 0;
+        }
+
+        .highlight-box h3 {
+            color: var(--accent-red);
+            font-size: 1.15rem;
+            margin-bottom: 10px;
+        }
+
+        a {
+            color: #60a5fa;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .contact-card {
+            background: linear-gradient(135deg, rgba(37,99,235,0.1), rgba(16,185,129,0.1));
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 24px;
+            margin-top: 24px;
+        }
+
+        @media (max-width: 640px) {
+            body {
+                padding: 16px 12px;
+            }
+            .container {
+                padding: 24px 18px;
+                border-radius: 16px;
+            }
+            h1 {
+                font-size: 1.8rem;
+            }
         }
     </style>
 </head>
 
 <body>
     <div class="container">
-        <h1>Privacy Policy</h1>
-
-        <p><strong>Effective Date:</strong> 9 June 2026</p>
+        <div class="header">
+            <span class="badge">Official Legal Document</span>
+            <h1>Privacy Policy</h1>
+            <p class="effective-date"><strong>Application:</strong> Zeno Fit (Calorie Counter & Fitness Tracker)<br><strong>Developer:</strong> Devistic Vertex &nbsp;|&nbsp; <strong>Effective Date:</strong> August 21, 2026</p>
+        </div>
 
         <p>
-            Devistic_Vertex built the Zeno Fit app as a fitness and health tracking application.
-            This Privacy Policy explains how we collect, use, store, and protect user information
-            when users use our application.
+            Welcome to <strong>Zeno Fit</strong>, a premium calorie counter and fitness tracking application developed and operated by <strong>Devistic Vertex</strong> ("we", "us", or "our"). 
+            We are committed to protecting your personal data, nutrition records, and privacy. 
+            This Privacy Policy explains how we collect, use, store, process, and safeguard your information when you use our mobile application and related services.
         </p>
 
-        <h2>Information We Collect</h2>
-        <p>Zeno Fit may collect and store the following information:</p>
+        <h2>1. Account Registration & User Authentication</h2>
+        <p>
+            Zeno Fit offers account registration so you can securely back up and sync your fitness and calorie data across devices:
+        </p>
         <ul>
-            <li>Username</li>
-            <li>Age</li>
-            <li>Weight</li>
-            <li>Height</li>
-            <li>Profile photo</li>
-            <li>Calories data</li>
-            <li>Workout progress</li>
-            <li>BMI information</li>
+            <li><strong>Email & Password Authentication:</strong> When registering via email, we store your email address, unique user ID (UUID), and encrypted password credentials via Supabase Authentication.</li>
+            <li><strong>Google Sign-In (OAuth):</strong> When signing in with your Google Account, we receive basic profile information provided by Google OAuth, including your email address, full name, and avatar picture URL.</li>
         </ul>
 
-        <h2>How We Use Information</h2>
+        <h2>2. Calorie Tracking, Nutrition & Fitness Data Collected</h2>
         <p>
-            The collected information is used only to provide fitness tracking features,
-            calculate BMI, monitor calorie goals, display progress, and improve the user experience
-            inside the app.
+            To deliver precise daily calorie calculations, macronutrient breakdowns (protein, carbs, fats), BMI tracking, and personalized goal planning, Zeno Fit processes:
         </p>
-
-        <h2>Login and Account Creation</h2>
-        <p>
-            Zeno Fit does not require users to create an account, sign up, or log in.
-        </p>
-
-        <h2>Local Data Storage</h2>
-        <p>
-            The app stores user fitness data locally on the user’s device. We do not operate a backend
-            server and do not upload personal fitness data to our own online database.
-        </p>
-
-        <h2>Permissions Used</h2>
-        <p>Zeno Fit may request the following permissions:</p>
         <ul>
-            <li><strong>Camera:</strong> To allow users to capture a profile photo.</li>
-            <li><strong>Gallery/Photos:</strong> To allow users to select a profile photo.</li>
-            <li><strong>Storage:</strong> To save or access app-related media where required.</li>
+            <li><strong>Physical Profile & Goals:</strong> Full Name, Age, Gender, Height, Current Weight, Target Goal Weight, and fitness targets (Cutting, Bulking, Weight Maintenance, Keto, High Protein).</li>
+            <li><strong>Calorie & Nutrition Logs:</strong> Logged meals (Breakfast, Lunch, Dinner, Snacks), calorie counts, macro ratios, water intake tracking, and custom food additions.</li>
+            <li><strong>AI Food Scanner & Camera Analysis:</strong> Photos of meals captured using your camera or uploaded from your photo library. These images are analyzed using <strong>Google Gemini AI vision models</strong> to estimate ingredients, portion sizes, calories, and macronutrients.</li>
+            <li><strong>Workout & Activity Records:</strong> Completed exercises, set logs (reps, weight), gym and home workout routines, step counts, and calculated active calories burned.</li>
         </ul>
 
-        <h2>Advertising</h2>
+        <h2>3. Device Permissions Requested</h2>
+        <div class="card-box">
+            <p>Zeno Fit requests access to the following device permissions to enable core application features:</p>
+            <ul>
+                <li><strong>Camera Permission:</strong> Used to capture photos of your meals for instant AI calorie scanning and to capture profile photos.</li>
+                <li><strong>Photos / Gallery / Storage Permission:</strong> Used to select meal photos or profile avatars from your device gallery.</li>
+                <li><strong>Physical Activity / Pedometer Permission:</strong> Used to count daily steps, estimate walking distance, and track physical movement.</li>
+                <li><strong>Notification Permission:</strong> Used to send timely local and push notifications for meal logging, hydration reminders, workout schedules, and daily streak alerts.</li>
+            </ul>
+        </div>
+
+        <h2>4. Cloud Synchronization & Third-Party Integrations</h2>
         <p>
-            Zeno Fit uses Google AdMob to display advertisements. AdMob may collect certain device
-            and advertising-related information according to Google’s own privacy practices.
-            We do not sell users’ personal information.
+            We partner with trusted service providers to power cloud backup, AI analysis, notifications, and monetization:
+        </p>
+        <ul>
+            <li><strong>Supabase Backend & Storage:</strong> Encrypted PostgreSQL cloud database and cloud storage hosting your account profile, meal logs, food scan history, water intake, and workout logs.</li>
+            <li><strong>Google Gemini AI:</strong> Processes food images captured in the app for automatic calorie and macronutrient estimation. Food images are analyzed securely and anonymously.</li>
+            <li><strong>Google AdMob:</strong> Serves advertisements (banner, interstitial, app open, and rewarded ads). AdMob may collect device identifiers (such as Android Advertising ID or IDFA) according to Google's Privacy Policy.</li>
+            <li><strong>Firebase Cloud Messaging (FCM):</strong> Delivers push notifications and reminders to your device.</li>
+            <li><strong>RevenueCat:</strong> Manages in-app purchases and premium membership subscriptions.</li>
+        </ul>
+
+        <div class="highlight-box">
+            <h3>5. Complete Account & Data Deletion Rights</h3>
+            <p>
+                You have full ownership of your data and can request or execute a permanent deletion of your account at any time:
+            </p>
+            <p style="margin-top: 8px;"><strong>In-App Account Deletion (Immediate):</strong></p>
+            <ol style="margin-left: 20px; color: #d1d5db; margin-bottom: 12px;">
+                <li>Open <strong>Zeno Fit</strong> and go to the <strong>Settings</strong> screen or <strong>Account Center</strong>.</li>
+                <li>Tap <strong>"Delete Account"</strong>.</li>
+                <li>Confirm data deletion in the red confirmation dialog.</li>
+            </ol>
+            <p style="margin-top: 12px; margin-bottom: 0;">
+                <strong>What gets removed:</strong> Clicking "Delete Account" immediately and permanently removes all your profile data, food scans, meal entries, water tracking, workout records, and FCM tokens from our Supabase cloud database, while also completely wiping cached storage from your local device.
+            </p>
+        </div>
+
+        <h2>6. Health & Medical Disclaimer</h2>
+        <p>
+            Zeno Fit is designed for informational, educational, and personal fitness tracking purposes only. The application does not provide medical advice, diagnosis, or treatment. Users should always consult a licensed medical professional or nutritionist before starting any specialized diet or workout program.
         </p>
 
-        <h2>Children’s Privacy</h2>
+        <h2>7. Children's Privacy</h2>
         <p>
-            Zeno Fit may be used by children. We do not knowingly collect unnecessary personal
-            information from children. Parents or guardians are encouraged to monitor children’s
-            app usage. If a parent or guardian believes that a child has provided personal information
-            that should be removed, they may contact us using the email address provided below.
+            Zeno Fit is designed for general audiences aged 13 and older. We do not knowingly collect or solicit personal information from children under 13 years of age. If you believe a child under 13 has provided personal data to us, please contact us for immediate deletion.
         </p>
 
-        <h2>Health and Fitness Information</h2>
+        <h2>8. Data Security</h2>
         <p>
-            Zeno Fit stores fitness-related information such as calories, weight, workouts, and BMI.
-            This information is used only for fitness tracking inside the app and should not be treated
-            as medical advice.
+            We implement HTTPS encryption for all data in transit, Row Level Security (RLS) policies on our database, and secure password hashing. While we take strong precautions, no method of transmission over the Internet is 100% secure.
         </p>
 
-        <h2>Third-Party Sharing</h2>
+        <h2>9. Policy Updates</h2>
         <p>
-            We do not share users’ personal fitness information with third parties. However, the app
-            uses Google AdMob for advertisements, and Google may process certain data according to
-            its own policies.
+            We may update this Privacy Policy from time to time to reflect changes in our app features or regulatory requirements. Updated versions will be published on this page with a revised effective date.
         </p>
 
-        <h2>Analytics</h2>
-        <p>
-            Zeno Fit does not use analytics services.
-        </p>
-
-        <h2>Data Security</h2>
-        <p>
-            We take reasonable measures to protect user information stored within the app. However,
-            no method of electronic storage is completely secure, and users are responsible for keeping
-            their devices protected.
-        </p>
-
-        <h2>Data Deletion</h2>
-        <p>
-            Since user data is stored locally on the device, users may delete their data by clearing
-            the app data from device settings or uninstalling the application.
-        </p>
-
-        <h2>Changes to This Privacy Policy</h2>
-        <p>
-            We may update this Privacy Policy from time to time. Any changes will be posted on this page
-            with an updated effective date.
-        </p>
-
-        <h2>Contact Us</h2>
-        <p>
-            If you have any questions about this Privacy Policy, please contact us:
-        </p>
-        <p>
-            <strong>Email:</strong> devisticvertex@gmail.com
-        </p>
+        <div class="contact-card">
+            <h2 style="margin-top: 0; color: #ffffff;">10. Contact Us</h2>
+            <p>If you have any questions, inquiries, or privacy concerns regarding Zeno Fit, please contact our support team:</p>
+            <p style="margin-bottom: 0;">
+                <strong>Developer / Company:</strong> Devistic Vertex<br>
+                <strong>Support Email:</strong> <a href="mailto:devisticvertex@gmail.com">devisticvertex@gmail.com</a>
+            </p>
+        </div>
     </div>
 </body>
 
 </html>
-```
